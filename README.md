@@ -40,3 +40,5 @@
   Post-publication decay of 13 classic signals (value, momentum, carry, trend and others), tracked from their original samples to September 2026.
 - #### [Portfolio Optimization in Statistical Arbitrage: A Deep Dive](https://github.com/fedeglan/quant-finance-notebooks/blob/main/Code/StatArb%20-%20Portfolio%20optimization%20methods.ipynb)
   Comparison of 19 position-sizing methods (1/N, shrinkage, HRP/HERC/NCO, min CVaR, ML) on pairs and PCA-residual stat-arb books, 2014–2026.
+- #### [Chaos: Is There Evidence of Chaotic Behavior in Financial Markets?][(https://github.com/fedeglan/quant-finance-notebooks/blob/main/Code/chaos_map/chaos_map.ipynb)](https://github.com/fedeglan/quant-finance-notebooks/blob/main/Code/Chaos%20in%20financial%20markets.ipynb)
+  Simplex projection, BDS and DFA tests for chaos on 1,107 rolling windows across 17 markets, 1972–2026, calibrated on systems with known answers and followed by an out-of-sample trading test.
