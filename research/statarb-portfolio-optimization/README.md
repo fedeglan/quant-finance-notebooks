@@ -1,5 +1,7 @@
 # Statistical arbitrage: does portfolio construction beat 1/N?
 
+**Article.** [Portfolio optimization in statistical arbitrage: a deep dive](https://fglancszpigel.medium.com/portfolio-optimization-in-statistical-arbitrage-a-deep-dive-34ae4b70e19f)
+
 **Question.** Across 19 weighting methods (mean-variance, shrinkage, risk parity, min-CVaR, hierarchical, meta-labeling and others), does any beat equal weighting on a PCA-residual book and a pairs book of US stocks?
 **Data.** `data/statarb_prices.csv.gz`: daily adjusted prices for 216 US tickers, 4,140 days from 2010-06 (Yahoo Finance via yfinance), committed (6.4 MB). `python fetch_data.py` downloads a fresh panel if the file is absent; a fresh download reaches today's date, so results will differ.
 **Method.** Walk-forward residual and pair signals, each weighting method scaled to a 10% volatility target, gross and net of costs, block-bootstrap intervals on Sharpe ratios and cost sensitivity to 2 bps and above.

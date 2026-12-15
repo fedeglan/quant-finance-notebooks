@@ -1,5 +1,7 @@
 # Alpha decay: where are the "textbook" signals today?
 
+**Article.** [Alpha decay: where are the textbook signals today?](https://fglancszpigel.medium.com/alpha-decay-where-are-the-textbook-signals-today-0350e7b21f94)
+
 **Question.** How much of the return of 13 classic long-short signals (size, value, momentum, reversal, profitability, investment, betting against beta, quality, FX carry, trend and others) survives after the original paper was published?
 **Data.** `data/alpha_decay_data.csv`: monthly long-short returns in percent, 1926-02 to 2026-09, 47 columns. Equity factors (`mkt_rf`, `smb`, `hml`, `rmw`, `cma`, `umd`, `str`, `ltr`, `rf`) come from the Kenneth R. French Data Library. `bab_*`, `qmj_*`, `hmld_*`, `val_*`, `mom_*` carry the names of the AQR Data Library series (source inferred from the names). `fx_*`, `bond_*`, `oil_*` and `*_call_rd` are the FRED block from which the notebook builds G10 FX carry and diversified trend; the FRED series ids and the exact construction of the bond and FX return columns are not documented in the repository, so there is no fetch script and the CSV is committed as is.
 **Method.** Each series is split into pre-sample, in-sample, post-sample and post-publication windows. Sharpe ratios, Newey-West t-statistics, Quandt-Andrews break tests with a block bootstrap, pooled McLean-Pontiff decay regressions, an event study around the publication year, and crowding proxies.
