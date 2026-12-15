@@ -1,0 +1,29 @@
+# Research notebooks (research/). Tested with Python 3.11.
+# Major versions are pinned to the ones the notebooks were last executed with.
+numpy>=2,<3
+pandas>=3,<4
+scipy>=1.17,<2
+statsmodels>=0.15,<0.16
+scikit-learn>=1.9,<2
+matplotlib>=3.11,<4
+seaborn>=0.13,<0.14
+pyarrow>=26,<27
+openpyxl>=3.1,<4
+networkx>=3,<4
+joblib>=1.6,<2
+tqdm>=4,<5
+arch>=9,<10               # chaos-in-markets, derivatives-and-risk/var
+hmmlearn>=0.3,<0.4        # carry-regime-shift
+causal-learn>=0.1.4,<0.2  # causal-factor-investing
+cvxpy>=1.9,<2             # statarb-portfolio-optimization
+highspy>=1.16,<2          # solver used by cvxpy in statarb-portfolio-optimization
+autograd>=1.9,<2          # statarb-portfolio-optimization
+yfinance>=1,<2            # fetch_data.py scripts, derivatives-and-risk, archive
+requests>=2,<3
+# execution
+jupyter>=1,<2
+nbconvert>=7,<8
+ipykernel>=7,<8
+
+tensorflow>=2.16,<3       # derivatives-and-risk/credit-risk-models and lsmc-american-options
+# Optional, only for archive/ (coursework): nnfs, selenium, lxml, investpy, python-telegram-bot==13.*

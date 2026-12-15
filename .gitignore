@@ -1,0 +1,17 @@
+# environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# data that is downloaded by fetch_data.py (see each study's README)
+research/causal-factor-investing/data/
+
+# intermediate files written while the notebooks run
+research/*/cache/
+research/*/out/
+research/statarb-portfolio-optimization/data/px.parquet
+research/statarb-portfolio-optimization/data/px_clean.parquet
+.claude/
