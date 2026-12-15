@@ -1,0 +1,9 @@
+{
+ "logistic_obs_SNR0dB": 0.8333333333333334,
+ "logistic_obs_SNR-3dB": 0.2,
+ "logistic_obs_SNR-6dB": 0.1,
+ "logistic_obs_SNR-9dB": 0.05,
+ "logistic_dynnoise_0.02": 1.0,
+ "logistic_dynnoise_0.05": 1.0,
+ "logistic_dynnoise_0.1": 1.0
+}

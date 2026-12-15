@@ -1,0 +1,47 @@
+{
+ "white_noise": {
+  "raw_p05": 0.05,
+  "filt_p05": 0.03333333333333333,
+  "filt_fail": 0
+ },
+ "AR1_0.7": {
+  "raw_p05": 1.0,
+  "filt_p05": 0.0,
+  "filt_fail": 0
+ },
+ "GARCH_returns": {
+  "raw_p05": 0.9833333333333333,
+  "filt_p05": 0.016666666666666666,
+  "filt_fail": 0
+ },
+ "logistic_SNR20dB": {
+  "raw_p05": 1.0,
+  "filt_p05": 1.0,
+  "filt_fail": 0
+ },
+ "logistic_SNR10dB": {
+  "raw_p05": 1.0,
+  "filt_p05": 1.0,
+  "filt_fail": 0
+ },
+ "logistic_SNR5dB": {
+  "raw_p05": 1.0,
+  "filt_p05": 1.0,
+  "filt_fail": 0
+ },
+ "logistic_SNR0dB": {
+  "raw_p05": 0.95,
+  "filt_p05": 0.05,
+  "filt_fail": 0
+ },
+ "henon_SNR10dB": {
+  "raw_p05": 1.0,
+  "filt_p05": 1.0,
+  "filt_fail": 0
+ },
+ "henon_SNR3dB": {
+  "raw_p05": 1.0,
+  "filt_p05": 0.9833333333333333,
+  "filt_fail": 0
+ }
+}

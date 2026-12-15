@@ -1,0 +1,52 @@
+{
+ "white_noise": {
+  "frac_p05": 0.0625,
+  "frac_p10": 0.075,
+  "median_p": 0.55
+ },
+ "AR1_0.7": {
+  "frac_p05": 0.025,
+  "frac_p10": 0.0375,
+  "median_p": 0.475
+ },
+ "GARCH_returns": {
+  "frac_p05": 0.1125,
+  "frac_p10": 0.15,
+  "median_p": 0.6416666666666666
+ },
+ "GARCH_logvol_proxy": {
+  "frac_p05": 0.225,
+  "frac_p10": 0.3375,
+  "median_p": 0.26666666666666666
+ },
+ "logistic_clean": {
+  "frac_p05": 1.0,
+  "frac_p10": 1.0,
+  "median_p": 0.016666666666666666
+ },
+ "logistic_SNR20dB": {
+  "frac_p05": 1.0,
+  "frac_p10": 1.0,
+  "median_p": 0.016666666666666666
+ },
+ "logistic_SNR10dB": {
+  "frac_p05": 1.0,
+  "frac_p10": 1.0,
+  "median_p": 0.016666666666666666
+ },
+ "logistic_SNR5dB": {
+  "frac_p05": 1.0,
+  "frac_p10": 1.0,
+  "median_p": 0.016666666666666666
+ },
+ "henon_SNR10dB": {
+  "frac_p05": 1.0,
+  "frac_p10": 1.0,
+  "median_p": 0.016666666666666666
+ },
+ "henon_SNR3dB": {
+  "frac_p05": 1.0,
+  "frac_p10": 1.0,
+  "median_p": 0.016666666666666666
+ }
+}

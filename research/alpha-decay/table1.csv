@@ -1,0 +1,18 @@
+Signal,Year,In-sample Sharpe,Post-publication Sharpe,Last 10 years Sharpe,"t-stat, last 10 years"
+Size (SMB),1981,0.19,0.01,-0.27,-0.9
+Long-term reversal,1985,0.39,0.16,-0.16,-0.4
+Short-term reversal,1990,1.14,0.16,-0.08,-0.3
+Value (HML),1992,0.61,0.19,-0.01,-0.0
+Momentum (UMD),1993,0.8,0.27,0.22,0.9
+US equity trend,2007,0.32,0.31,0.24,0.7
+"FX carry, G10",2007,0.54,0.22,0.29,1.2
+Investment (CMA),2008,0.74,0.04,-0.06,-0.2
+"Time-series momentum, 16 markets",2012,0.78,0.11,0.01,0.1
+Value at current prices (HML Devil),2013,0.32,-0.02,0.07,0.2
+Momentum everywhere,2013,0.62,0.25,0.22,0.7
+Profitability (RMW),2013,0.42,0.23,0.24,0.8
+Value everywhere,2013,0.49,0.17,0.19,0.6
+"Betting against beta, US",2014,0.71,0.45,0.33,1.4
+"Betting against beta, ex-US",2014,0.87,1.24,1.07,2.8
+"Quality minus junk, US",2019,0.58,-0.01,0.15,0.5
+"Quality minus junk, ex-US",2019,0.89,0.42,0.63,2.1

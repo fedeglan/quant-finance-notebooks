@@ -1,0 +1,14 @@
+{
+ "logistic_10dB": {
+  "share_positive": 1.0,
+  "mean_z": 35.64232092476767
+ },
+ "henon_10dB": {
+  "share_positive": 1.0,
+  "mean_z": 25.014657309618563
+ },
+ "gjr_garch_asymmetric_truth": {
+  "rejection_rate": 0.03333333333333333,
+  "share_positive": 0.35
+ }
+}

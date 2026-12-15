@@ -1,0 +1,34 @@
+{
+ "white_noise": {
+  "frac_p05": 0.058333333333333334,
+  "frac_p10": 0.1
+ },
+ "AR1_0.7": {
+  "frac_p05": 0.1,
+  "frac_p10": 0.15833333333333333
+ },
+ "GARCH_returns": {
+  "frac_p05": 0.041666666666666664,
+  "frac_p10": 0.08333333333333333
+ },
+ "logistic_SNR10dB": {
+  "frac_p05": 1.0,
+  "frac_p10": 1.0
+ },
+ "logistic_SNR5dB": {
+  "frac_p05": 1.0,
+  "frac_p10": 1.0
+ },
+ "logistic_SNR0dB": {
+  "frac_p05": 0.4666666666666667,
+  "frac_p10": 0.6666666666666666
+ },
+ "logistic_SNR-3dB": {
+  "frac_p05": 0.15,
+  "frac_p10": 0.23333333333333334
+ },
+ "henon_SNR10dB": {
+  "frac_p05": 1.0,
+  "frac_p10": 1.0
+ }
+}
