@@ -14,4 +14,3 @@ research/*/cache/
 research/*/out/
 research/statarb-portfolio-optimization/data/px.parquet
 research/statarb-portfolio-optimization/data/px_clean.parquet
-.claude/
